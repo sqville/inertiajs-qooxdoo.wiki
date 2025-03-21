@@ -3,7 +3,7 @@
 ## Inertiajs
 * Only require Inertia's core package.
 * Must modify the local commonjs package (node_modules/@inertiajs/core/dist/index.js) to properly require axios.
-* You must add @inertiaHead and @inertia compiler hints to the template page.
+* Must add @inertiaHead and @inertia compiler hints to the template page.
 
 ## Qooxdoo
 * Application.js file contains a member function called "createInertia" that "removes" the component aspect of Inertia for qooxdoo by wrapping Inertia.router.init function with "inertia.router.initqx". This wrapper function includes an empty resolveComponent object and a resolved swapComponent promise. 

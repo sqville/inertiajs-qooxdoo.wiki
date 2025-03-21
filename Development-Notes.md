@@ -6,7 +6,7 @@
 * Must add @inertiaHead and @inertia compiler hints to the template page.
 
 ## Qooxdoo
-* Application.js file contains a member function called "createInertia" that "removes" the component aspect of Inertia for qooxdoo by wrapping Inertia.router.init function with "inertia.router.initqx". This wrapper function includes an empty resolveComponent object and a resolved swapComponent promise. 
+* Application.js file contains a member function called "createInertia" that "removes" the component aspect of Inertia for qooxdoo by wrapping Inertia.router.init function with "inertia.router.initqx". This wrapper function includes an empty resolveComponent object and a resolved swapComponent qx.Promise. 
 > Note: Not sure of any unintended consequences with this approach.
 * All UI components needing to interact with the backend are passed, by reference, the following two key objects:
   * irouter - an initialized Inertia.router object.
